@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inaaya Mohamed | ECE & Space Science Portfolio</title>
+  <style>
+    :root {
+      --bg: #f7f9f8;
+      --surface: #ffffff;
+      --primary: #14452f;
+      --primary-light: #e7f0ec;
+      --text: #1c2420;
+      --muted: #58665f;
+      --border: #dce4e0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.25rem;
+      margin-bottom: 0.4rem;
+    }
+
+    header p.subtitle {
+      font-size: 1.05rem;
+      opacity: 0.92;
+      margin-bottom: 1.25rem;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .contact-links a,
+    .contact-links span {
+      color: #ffffff;
+      text-decoration: none;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    .contact-links a:hover {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      color: var(--primary);
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid var(--primary-light);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.1rem;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.3rem;
+      color: var(--text);
+    }
+
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .tag {
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 0.88rem;
+      font-weight: 500;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin-bottom: 0.45rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      padding-bottom: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Inaaya Mohamed</h1>
+    <p class="subtitle">B.E. Electronics and Communication Engineering | First-Year Student at KPRIET, Coimbatore</p>
+    <div class="contact-links">
+      <span>Coimbatore, Tamil Nadu</span>
+      <a href="mailto:inaayatoufiq@gmail.com">inaayatoufiq@gmail.com</a>
+      <a href="tel:+919745898822">+91 9745898822</a>
+      <a href="https://github.com/Inaaya-21" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/inaaya-mohamed-581228432" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="objective">
+      <h2>Career Objective</h2>
+      <p>
+        To become an exoplanet researcher and contribute to the exploration of other worlds and the greater universe.
+        I aim to use my curiosity, analytical thinking, and technical skills to make a meaningful impact in the field
+        of space science, and inspire others through my journey.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Arduino Rain Sensor Project</h3>
+          <p class="meta">Hardware &amp; Sensing</p>
+          <p>Built a rain-sensing project using Arduino to detect moisture/rainfall.</p>
+        </div>
+        <div class="card">
+          <h3>Smart Waste Segregation Project</h3>
+          <p class="meta">Automation &amp; Embedded Systems</p>
+          <p>Developed a project focused on automated waste segregation.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills I'm Building</h2>
+      <div class="tags">
+        <span class="tag">C</span>
+        <span class="tag">C++</span>
+        <span class="tag">Python</span>
+        <span class="tag">Arduino</span>
+        <span class="tag">MATLAB</span>
+        <span class="tag">Cloud Computing</span>
+        <span class="tag">IoT</span>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>B.E. Electronics and Communication Engineering</h3>
+          <p class="meta">KPRIET, Coimbatore | 2026 – Present</p>
+        </div>
+        <div class="card">
+          <h3>Higher Secondary (ISC)</h3>
+          <p class="meta">Seventh Day Adventist Higher Secondary School, Kochi, Kerala | 2025 – 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <ul>
+        <li><strong>MATLAB Onramp</strong> – MathWorks</li>
+        <li><strong>Google Cloud Digital Leader</strong> – Google Skills</li>
+        <li><strong>IoT and Digital Transformation</strong> – Cisco Networking Academy</li>
+      </ul>
+    </section>
+
+    <section id="achievements">
+      <h2>Achievements</h2>
+      <ul>
+        <li>School Valedictorian (2 times)</li>
+        <li>ISC Board Exam – 95% (Class 12)</li>
+        <li>ICSE Board Exam – 93.4% (Class 10)</li>
+        <li>Kalathilakam Award</li>
+        <li>Best Overall Female Artist of the Year</li>
+        <li>1st DAN Black Belt in Karate</li>
+      </ul>
+    </section>
+
+    <section id="languages-hobbies">
+      <div class="grid-2">
+        <div>
+          <h2>Languages</h2>
+          <ul>
+            <li><strong>English:</strong> Fluent</li>
+            <li><strong>Hindi:</strong> Fluent</li>
+            <li><strong>Tamil:</strong> Native</li>
+            <li><strong>Malayalam:</strong> Fluent (Spoken)</li>
+            <li><strong>German:</strong> Learning</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Hobbies</h2>
+          <ul>
+            <li>Reading</li>
+            <li>Watching movies</li>
+            <li>Listening to music</li>
+            <li>Dancing</li>
+            <li>Singing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Inaaya Mohamed. Built for GitHub Pages.</p>
+  </footer>
+</body>
+</html>
